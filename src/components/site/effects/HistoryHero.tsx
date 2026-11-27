@@ -122,7 +122,7 @@ export function HistoryHero({
                   {wordA} <BrushWord>{wordB}</BrushWord>
                 </p>
               </div>
-              <p className="-mt-1.5 m-0 max-w-[460px] text-pretty text-[15px] leading-[1.5] text-on-dark-1 dk:mt-0 dk:max-w-[540px] dk:text-[20px] dk:leading-[1.6]">
+              <p className="m-0 max-w-[460px] text-pretty text-[15px] leading-[1.5] text-on-dark-1 dk:mt-0 dk:max-w-[540px] dk:text-[20px] dk:leading-[1.6]">
                 {intro}
               </p>
             </div>
@@ -141,6 +141,10 @@ export function HistoryHero({
           style={{ fontSize: `${fontPx}px`, opacity: wordsOpacity }}
         >
           <span style={{ transform: `translateX(${-push}px)` }}>{wordA}</span>
+          {/* Vraie espace : invisible dans un conteneur flex (l'écart visuel
+              vient du bloc ci-dessous), mais sans elle Google, les lecteurs
+              d'écran et les traducteurs lisaient « Notrehistoire ». */}
+          {' '}
           <span ref={gapRef} aria-hidden className="inline-block" style={{ width: `${gapW + fontPx * 0.25}px` }} />
           <span style={{ transform: `translateX(${push}px)` }}>
             <BrushWord>{wordB}</BrushWord>

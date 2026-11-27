@@ -169,9 +169,10 @@ export function SponsorInteractive({ locale, t }: { locale: Locale; t: SponsorTe
           <Reveal className="flex flex-col gap-4">
             <h2 className="m-0 font-serif text-[clamp(30px,3.6vw,46px)] font-medium leading-[1.15]">
               {t.inscriptionTitlePre}
-              <span className="relative inline-block">
+              {/* En ligne, pas inline-block : voir BrushWord (traducteurs). */}
+              <span className="relative whitespace-nowrap">
                 {t.inscriptionTitleWord}
-                <Brush className="absolute bottom-[-0.12em] left-[-3%] h-[0.22em] w-[106%]" />
+                <Brush className="absolute bottom-[-0.05em] left-[-3%] h-[0.22em] w-[106%]" />
               </span>
               {t.inscriptionTitlePost}
             </h2>

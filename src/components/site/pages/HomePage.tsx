@@ -259,7 +259,9 @@ export function HomePage({ locale }: { locale: Locale }) {
       <section className="relative flex min-h-svh flex-col justify-end overflow-hidden bg-night text-cream dk:hidden">
         <HeroBackground src={HOME_POOL[0].src} alt={t.heroImgAlt} position={HOME_POOL[0].position} pool={HOME_POOL} />
         <div className="absolute inset-0 bg-[linear-gradient(180deg,var(--scrim-1)_0%,var(--scrim-2)_30%,var(--scrim-5)_58%,var(--scrim-5)_100%)]" />
-        <div className="relative flex flex-col items-center gap-[14px] px-5 pb-10 pt-[120px] text-center">
+        {/* pb-[72px] : le bouton pause des photos (44 px à 16 px du bas)
+            cachait la fin de la ligne « RNA » (27/11/2026). */}
+        <div className="relative flex flex-col items-center gap-[14px] px-5 pb-[72px] pt-[120px] text-center">
           <Eyebrow dark className="text-[12px]">
             {t.eyebrow}
           </Eyebrow>

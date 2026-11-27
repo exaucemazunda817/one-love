@@ -32,7 +32,7 @@ export function Footer({ locale }: { locale: Locale }) {
       <div className="mx-auto flex max-w-[1200px] flex-col gap-8 px-[clamp(20px,4vw,32px)] pb-6 pt-[clamp(40px,5vw,56px)]">
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,210px),1fr))] gap-8">
           <Reveal variant="soft" className="flex flex-col gap-3.5">
-            <Image src="/brand/logo-one-love-rond.png" alt="One Love" width={88} height={88} className="h-[88px] w-[88px]" />
+            <Image src="/brand/logo-one-love-rond.png" alt="One Love" translate="no" width={88} height={88} className="h-[88px] w-[88px]" />
             <p className="m-0 font-serif text-[18px] italic leading-[1.4] text-cream">{t.motto}</p>
           </Reveal>
 
