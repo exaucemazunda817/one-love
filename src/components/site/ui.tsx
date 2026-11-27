@@ -53,16 +53,26 @@ export function Brush({
   );
 }
 
-/** Mot-clé souligné au pinceau dans un titre. */
+/** Mot-clé souligné au pinceau dans un titre.
+ *
+ * Span EN LIGNE (pas `inline-block`) : les traducteurs des navigateurs
+ * (Chrome, Google Traduction) traitent un `inline-block` comme un morceau à
+ * part. Ils collaient alors les mots (« Notrehistoire », « Donnez
+ * votretemps ») et traduisaient le mot seul, hors de sa phrase (« temps, »
+ * devenait « températures »). Testé le 27/11/2026 : en ligne, la phrase est
+ * traduite d'un bloc et reste juste. `whitespace-nowrap` garde le mot (ou
+ * « RÊVES 2 ») sur une seule ligne, sous son trait. Un span en ligne est plus
+ * haut qu’un inline-block (zone des lettres, pas hauteur de ligne) : le trait
+ * passe de -0,12 em à -0,05 em pour rester à la même place. */
 export function BrushWord({ children }: { children: ReactNode }) {
   return (
-    <span className="relative inline-block">
+    <span className="relative whitespace-nowrap">
       {children}
       <svg
         viewBox="0 0 200 20"
         preserveAspectRatio="none"
         aria-hidden="true"
-        className="absolute bottom-[-0.12em] left-[-3%] h-[0.22em] w-[106%]"
+        className="absolute bottom-[-0.05em] left-[-3%] h-[0.22em] w-[106%]"
       >
         <path d={BRUSH_PATH} fill="url(#ol-brush)" />
       </svg>
@@ -138,7 +148,7 @@ export function TextHero({
           <h1 className="m-0 max-w-[820px] text-balance font-serif text-[clamp(34px,5vw,56px)] font-medium leading-[1.1] tracking-[-0.01em]">
             {title}
           </h1>
-          {intro && <p className="-mt-1.5 m-0 max-w-[620px] text-pretty text-[15px] leading-[1.5] text-on-dark-1 dk:mt-0 dk:text-[17px] dk:leading-[1.6]">{intro}</p>}
+          {intro && <p className="m-0 max-w-[620px] text-pretty text-[15px] leading-[1.5] text-on-dark-1 dk:mt-0 dk:text-[17px] dk:leading-[1.6]">{intro}</p>}
         </Reveal>
       </section>
       {back && <BackStrip href={back.href} locale={back.locale} />}

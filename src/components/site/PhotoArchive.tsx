@@ -69,6 +69,9 @@ export function PhotoArchive({ months, locale, altPrefix }: { months: CentreMont
               <Reveal className="flex flex-col gap-1">
                 <h3 id={`mois-${m.key}`} className="m-0 flex flex-wrap items-baseline gap-x-3 font-serif text-[clamp(22px,2.4vw,28px)] font-medium text-ink">
                   {m.label[locale]}
+                  {/* Séparateur lu seulement par Google et les lecteurs d'écran
+                      (sinon « Juin 20228 photos ») ; l'écart visuel vient de gap-x-3. */}
+                  <span className="sr-only">, </span>
                   <span className="font-sans text-[13px] font-bold uppercase tracking-[0.08em] text-ink-soft">{t.count(m.photos.length)}</span>
                 </h3>
                 <p className="m-0 text-pretty text-[16px] leading-[1.6] text-ink-body">{m.caption[locale]}</p>

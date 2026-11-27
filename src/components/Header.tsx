@@ -105,8 +105,8 @@ export function Header({ locale }: { locale: Locale }) {
       {/* Desktop (≥ 1200 px) */}
       <header className="fixed inset-x-0 top-[max(1rem,env(safe-area-inset-top))] z-40 hidden px-8 dk:block">
         <div className="mx-auto flex max-w-[1280px] items-center gap-4 rounded-full border border-gold/25 bg-night/85 py-2 pl-3 pr-3 shadow-ol-float backdrop-blur-md">
-          <Link href={localeHref('/', locale)} aria-label={t.home} className="flex flex-none">
-            <Image src={LOGO} alt="One Love" width={48} height={48} priority className="h-12 w-12" />
+          <Link href={localeHref('/', locale)} aria-label={t.home} translate="no" className="flex flex-none">
+            <Image src={LOGO} alt="One Love" translate="no" width={48} height={48} priority className="h-12 w-12" />
           </Link>
           <nav className="flex min-w-0 flex-1 justify-center" aria-label={locale === 'fr' ? 'Navigation principale' : 'Main navigation'}>
             {t.nav.map((item) => {
@@ -158,8 +158,8 @@ export function Header({ locale }: { locale: Locale }) {
       {/* Mobile (< 1200 px) */}
       <header className="fixed inset-x-0 top-[max(1rem,env(safe-area-inset-top))] z-40 px-4 dk:hidden">
         <div className="mx-auto flex max-w-[1280px] items-center justify-between rounded-full border border-gold/25 bg-night/85 py-1.5 pl-2.5 pr-1.5 shadow-ol-float backdrop-blur-md">
-        <Link href={localeHref('/', locale)} aria-label={t.home} className="flex">
-          <Image src={LOGO} alt="One Love" width={44} height={44} priority className="h-11 w-11" />
+        <Link href={localeHref('/', locale)} aria-label={t.home} translate="no" className="flex">
+          <Image src={LOGO} alt="One Love" translate="no" width={44} height={44} priority className="h-11 w-11" />
         </Link>
         <div className="flex items-center gap-1">
           <Link
@@ -197,7 +197,7 @@ export function Header({ locale }: { locale: Locale }) {
           className="ol-menu fixed inset-0 z-50 flex flex-col overflow-auto bg-night/85 text-cream backdrop-blur-xl dk:hidden"
         >
           <div className="flex items-center justify-between px-4 py-2">
-            <Image src={LOGO} alt="One Love" width={44} height={44} className="h-11 w-11" />
+            <Image src={LOGO} alt="One Love" translate="no" width={44} height={44} className="h-11 w-11" />
             <button
               type="button"
               onClick={closeMenu}
