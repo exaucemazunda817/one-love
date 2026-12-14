@@ -54,8 +54,8 @@ export const NEWS: NewsArticle[] = [
     img: '/histoire/posters/2026-12-reves-2-musee-national.webp',
     video: '2026-12-reves-2-musee-national',
     alt: {
-      fr: 'Un enfant souriant joue d’un xylophone en bois au Musée National.',
-      en: 'A smiling child plays a wooden xylophone at the National Museum.'
+      fr: 'Des garçons rient dans le minibus, pendant la sortie au Musée National.',
+      en: 'Boys laughing in the minibus during the outing to the National Museum.'
     },
     source: 'https://www.instagram.com/reel/Dg5j2dYgrDg/'
   },
