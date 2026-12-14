@@ -35,6 +35,31 @@ export const NEWS_TAGS: Record<NewsTag, L> = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: 'reves-2-visite-musee-national',
+    date: '2026-12-13',
+    tag: 'reves',
+    title: { fr: 'À la découverte du Musée National', en: 'Discovering the National Museum' },
+    lead: {
+      fr: 'Apprendre, c’est aussi partir à la découverte de son histoire et de sa culture.',
+      en: 'Learning also means discovering your own history and culture.'
+    },
+    body: {
+      fr: [
+        'Dans le cadre du projet RÊVES 2, les enfants ont eu l’occasion de visiter le Musée National et de vivre une expérience enrichissante.'
+      ],
+      en: [
+        'As part of the RÊVES 2 project, the children had the opportunity to visit the National Museum and enjoy an enriching experience.'
+      ]
+    },
+    img: '/histoire/posters/2026-12-reves-2-musee-national.webp',
+    video: '2026-12-reves-2-musee-national',
+    alt: {
+      fr: 'Un enfant souriant joue d’un xylophone en bois au Musée National.',
+      en: 'A smiling child plays a wooden xylophone at the National Museum.'
+    },
+    source: 'https://www.instagram.com/reel/Dg5j2dYgrDg/'
+  },
+  {
     slug: 'reves-2-ateliers-passions-talents',
     date: '2026-11-04',
     tag: 'reves',
